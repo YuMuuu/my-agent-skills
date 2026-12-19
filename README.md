@@ -18,6 +18,7 @@ repository のルートで次のコマンドを実行します。Codex 全体で
 ```sh
 CODEX_SKILLS_DIR="${CODEX_HOME:-$HOME/.codex}/skills"
 mkdir -p "$CODEX_SKILLS_DIR"
+ln -sfn "$PWD/skills/ableton-live" "$CODEX_SKILLS_DIR/ableton-live"
 ln -sfn "$PWD/skills/commit-message" "$CODEX_SKILLS_DIR/commit-message"
 ln -sfn "$PWD/skills/code-comments" "$CODEX_SKILLS_DIR/code-comments"
 ln -sfn "$PWD/skills/code-review" "$CODEX_SKILLS_DIR/code-review"
@@ -37,6 +38,9 @@ pnpm lint
 ```
 
 ## 現在実装しているスキル
+
+- [`ableton-live`](skills/ableton-live/SKILL.md)
+  AbletonOSC で Live セットの状態を取得し、テンポや MIDI クリップ、デバイスのパラメーターを操作する。
 
 - `code-comments`
   日本語の通常コメント、TODO、FIXME を作成・改善する。処理内容（what）の繰り返しを避け、コードから分からない理由や制約を説明する。
