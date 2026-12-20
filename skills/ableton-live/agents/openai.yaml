@@ -1,0 +1,3 @@
+interface:
+  display_name: "Ableton Live"
+  short_description: "AbletonOSC で Live のトラック、MIDI クリップ、デバイスを操作する"
